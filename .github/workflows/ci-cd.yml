@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 env:
-  APP_VERSION: "1.0"
+  APP_VERSION: "1.1"
   TF_IN_AUTOMATION: "true"
 
 # bash with pipefail, so a failing command in a pipe fails the step
