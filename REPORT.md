@@ -2,7 +2,7 @@
 
 ## Group Members
 
-Deme Kalev (individual submission)
+Demetar Kalev (individual submission)
 
 ## GitHub Repository
 
